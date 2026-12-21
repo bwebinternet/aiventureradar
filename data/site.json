@@ -1,0 +1,189 @@
+{
+ "site": {
+  "name": "AI Venture Radar",
+  "url": "https://aiventureradar.com",
+  "tagline": "Who is funding AI — every round, every investor, tracked daily.",
+  "sample": true,
+  "updated": "2026-12-21"
+ },
+ "companies": [
+  {
+   "slug": "example-vision-labs",
+   "name": "Example Vision Labs",
+   "category": "Computer Vision",
+   "country": "US",
+   "website": "https://example.com",
+   "description": "Sample company used to preview the layout. Builds vision models for warehouse robotics."
+  },
+  {
+   "slug": "sample-legal-ai",
+   "name": "Sample Legal AI",
+   "category": "Legal Tech",
+   "country": "DE",
+   "website": "https://example.com",
+   "description": "Sample company used to preview the layout. Drafts and reviews contracts with language models."
+  },
+  {
+   "slug": "demo-bio-models",
+   "name": "Demo Bio Models",
+   "category": "AI for Science",
+   "country": "GB",
+   "website": "https://example.com",
+   "description": "Sample company used to preview the layout. Foundation models for protein design."
+  },
+  {
+   "slug": "placeholder-agents",
+   "name": "Placeholder Agents",
+   "category": "AI Agents",
+   "country": "FR",
+   "website": "https://example.com",
+   "description": "Sample company used to preview the layout. Autonomous agents for finance back offices."
+  }
+ ],
+ "investors": [
+  {
+   "slug": "example-ventures",
+   "name": "Example Ventures",
+   "type": "VC"
+  },
+  {
+   "slug": "sample-capital",
+   "name": "Sample Capital",
+   "type": "VC"
+  },
+  {
+   "slug": "demo-growth-partners",
+   "name": "Demo Growth Partners",
+   "type": "Growth"
+  },
+  {
+   "slug": "placeholder-angels",
+   "name": "Placeholder Angels",
+   "type": "Angel network"
+  }
+ ],
+ "rounds": [
+  {
+   "id": "r1",
+   "company": "example-vision-labs",
+   "round": "Series B",
+   "amount_usd": 85000000,
+   "date": "2026-12-18",
+   "lead": [
+    "example-ventures"
+   ],
+   "investors": [
+    "example-ventures",
+    "sample-capital"
+   ],
+   "summary": "Sample entry: the startup raised a Series B to expand its robotics vision platform to European warehouses.",
+   "sources": [
+    {
+     "title": "Sample source",
+     "url": "https://example.com",
+     "publisher": "Example News"
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "company": "sample-legal-ai",
+   "round": "Seed",
+   "amount_usd": 6500000,
+   "date": "2026-12-17",
+   "lead": [
+    "placeholder-angels"
+   ],
+   "investors": [
+    "placeholder-angels"
+   ],
+   "summary": "Sample entry: seed round to hire engineers and launch a contract-review product for mid-sized law firms.",
+   "sources": [
+    {
+     "title": "Sample source",
+     "url": "https://example.com",
+     "publisher": "Example News"
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "company": "demo-bio-models",
+   "round": "Series A",
+   "amount_usd": 32000000,
+   "date": "2026-12-16",
+   "lead": [
+    "sample-capital"
+   ],
+   "investors": [
+    "sample-capital",
+    "demo-growth-partners"
+   ],
+   "summary": "Sample entry: Series A to train larger protein-design models and open a wet lab.",
+   "sources": [
+    {
+     "title": "Sample source",
+     "url": "https://example.com",
+     "publisher": "Example News"
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "company": "placeholder-agents",
+   "round": "Series C",
+   "amount_usd": 210000000,
+   "date": "2026-12-12",
+   "lead": [
+    "demo-growth-partners"
+   ],
+   "investors": [
+    "demo-growth-partners",
+    "example-ventures"
+   ],
+   "summary": "Sample entry: growth round to scale finance agents across banks in Europe and the US.",
+   "sources": [
+    {
+     "title": "Sample source",
+     "url": "https://example.com",
+     "publisher": "Example News"
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "company": "example-vision-labs",
+   "round": "Series A",
+   "amount_usd": 24000000,
+   "date": "2025-06-03",
+   "lead": [
+    "sample-capital"
+   ],
+   "investors": [
+    "sample-capital"
+   ],
+   "summary": "Sample entry: earlier Series A round.",
+   "sources": [
+    {
+     "title": "Sample source",
+     "url": "https://example.com",
+     "publisher": "Example News"
+    }
+   ]
+  }
+ ],
+ "weeks": [
+  {
+   "slug": "2026-w51",
+   "start": "2026-12-14",
+   "end": "2026-12-20",
+   "title": "Sample week: robotics vision and finance agents lead",
+   "intro": "This is a preview of the weekly digest. Once the pipeline runs, Claude writes a short original summary of the week's rounds here.",
+   "rounds": [
+    "r1",
+    "r2",
+    "r3"
+   ]
+  }
+ ]
+}

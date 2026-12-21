@@ -1,0 +1,12 @@
+{
+  "_note": "RSS feeds that regularly report AI funding rounds. Failing feeds are skipped; add or remove freely.",
+  "feeds": [
+    {"name": "TechCrunch AI", "url": "https://techcrunch.com/category/artificial-intelligence/feed/"},
+    {"name": "TechCrunch Venture", "url": "https://techcrunch.com/category/venture/feed/"},
+    {"name": "Crunchbase News", "url": "https://news.crunchbase.com/feed/"},
+    {"name": "VentureBeat AI", "url": "https://venturebeat.com/category/ai/feed/"},
+    {"name": "SiliconANGLE AI", "url": "https://siliconangle.com/category/ai/feed/"},
+    {"name": "EU-Startups", "url": "https://www.eu-startups.com/feed/"},
+    {"name": "Tech.eu", "url": "https://tech.eu/feed/"}
+  ]
+}
