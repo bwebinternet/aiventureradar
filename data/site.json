@@ -3,171 +3,602 @@
   "name": "AI Venture Radar",
   "url": "https://aiventureradar.com",
   "tagline": "Who is funding AI — every round, every investor, tracked daily.",
-  "sample": true,
+  "sample": false,
   "updated": "2026-12-21"
  },
  "companies": [
   {
-   "slug": "example-vision-labs",
-   "name": "Example Vision Labs",
-   "category": "Computer Vision",
+   "slug": "halter",
+   "name": "Halter",
+   "category": "Other AI",
+   "country": "NZ",
+   "website": null,
+   "description": "Makes solar-powered, satellite-connected smart collars for cattle, with virtual fencing, herd tracking, and an AI assistant."
+  },
+  {
+   "slug": "savitar-enterprises",
+   "name": "Savitar Enterprises",
+   "category": "Enterprise AI",
+   "country": null,
+   "website": null,
+   "description": "AI-native operating system for energy and utility operators, covering inspection, maintenance and protection of critical infrastructure."
+  },
+  {
+   "slug": "ellipsis-health-inc",
+   "name": "Ellipsis Health Inc.",
+   "category": "Healthcare AI",
    "country": "US",
-   "website": "https://example.com",
-   "description": "Sample company used to preview the layout. Builds vision models for warehouse robotics."
+   "website": null,
+   "description": "Builds Sage, an AI care manager that contacts patients by phone and text to close care gaps and support care transitions."
   },
   {
-   "slug": "sample-legal-ai",
-   "name": "Sample Legal AI",
-   "category": "Legal Tech",
-   "country": "DE",
-   "website": "https://example.com",
-   "description": "Sample company used to preview the layout. Drafts and reviews contracts with language models."
+   "slug": "minoic-intelligence-inc",
+   "name": "Minoic Intelligence Inc.",
+   "category": "Robotics",
+   "country": null,
+   "website": null,
+   "description": "Builds physical AI that coordinates heavy machinery and plant data to run quarries and industrial plants autonomously."
   },
   {
-   "slug": "demo-bio-models",
-   "name": "Demo Bio Models",
-   "category": "AI for Science",
-   "country": "GB",
-   "website": "https://example.com",
-   "description": "Sample company used to preview the layout. Foundation models for protein design."
-  },
-  {
-   "slug": "placeholder-agents",
-   "name": "Placeholder Agents",
+   "slug": "solid",
+   "name": "Solid",
    "category": "AI Agents",
-   "country": "FR",
-   "website": "https://example.com",
-   "description": "Sample company used to preview the layout. Autonomous agents for finance back offices."
+   "country": "US",
+   "website": null,
+   "description": "Builds autonomous AI agents with dedicated operating environments to run company operations end to end."
+  },
+  {
+   "slug": "superdial-inc",
+   "name": "SuperDial Inc.",
+   "category": "Healthcare AI",
+   "country": null,
+   "website": null,
+   "description": "Develops AI voice agents that automate healthcare payer operations, insurance verification, and administrative outreach."
+  },
+  {
+   "slug": "all-purpose-inc",
+   "name": "All Purpose Inc.",
+   "category": "AI Agents",
+   "country": null,
+   "website": null,
+   "description": "Helps organizations build and optimize AI agent swarms, selecting the right models, tools, and harnesses for each customer."
+  },
+  {
+   "slug": "aesona",
+   "name": "Aesona",
+   "category": "Other AI",
+   "country": null,
+   "website": null,
+   "description": "Builds personalized AI models that mirror individual users' thinking, tuned on hardware users own."
+  },
+  {
+   "slug": "freebuff-inc",
+   "name": "Freebuff Inc.",
+   "category": "Developer Tools",
+   "country": "US",
+   "website": null,
+   "description": "Free, ad-supported AI coding tool and chatbot for developers and consumers."
+  },
+  {
+   "slug": "desert-ant-labs",
+   "name": "Desert Ant Labs",
+   "category": "AI Infrastructure",
+   "country": "NL",
+   "website": null,
+   "description": "Builds specialised AI models, an SDK, and an inference engine that run AI directly on phones, laptops, and browsers."
+  },
+  {
+   "slug": "simpleclub",
+   "name": "simpleclub",
+   "category": "Education AI",
+   "country": "DE",
+   "website": null,
+   "description": "AI-powered platform for training, retraining, and continuing education of skilled workers in companies."
   }
  ],
  "investors": [
   {
-   "slug": "example-ventures",
-   "name": "Example Ventures",
-   "type": "VC"
+   "slug": "blackbird",
+   "name": "Blackbird",
+   "type": "Investor"
   },
   {
-   "slug": "sample-capital",
-   "name": "Sample Capital",
-   "type": "VC"
+   "slug": "iconiq",
+   "name": "ICONIQ",
+   "type": "Investor"
   },
   {
-   "slug": "demo-growth-partners",
-   "name": "Demo Growth Partners",
-   "type": "Growth"
+   "slug": "dst-global",
+   "name": "DST Global",
+   "type": "Investor"
   },
   {
-   "slug": "placeholder-angels",
-   "name": "Placeholder Angels",
-   "type": "Angel network"
+   "slug": "skip-capital",
+   "name": "Skip Capital",
+   "type": "Investor"
+  },
+  {
+   "slug": "bond",
+   "name": "BOND",
+   "type": "Investor"
+  },
+  {
+   "slug": "founders-fund",
+   "name": "Founders Fund",
+   "type": "Investor"
+  },
+  {
+   "slug": "icehouse-ventures",
+   "name": "Icehouse Ventures",
+   "type": "Investor"
+  },
+  {
+   "slug": "rmb-capitalworks",
+   "name": "RMB Capitalworks",
+   "type": "Investor"
+  },
+  {
+   "slug": "cvs-health-ventures",
+   "name": "CVS Health Ventures",
+   "type": "Investor"
+  },
+  {
+   "slug": "salesforce",
+   "name": "Salesforce",
+   "type": "Investor"
+  },
+  {
+   "slug": "khosla-ventures",
+   "name": "Khosla Ventures",
+   "type": "Investor"
+  },
+  {
+   "slug": "green-sands-equity",
+   "name": "Green Sands Equity",
+   "type": "Investor"
+  },
+  {
+   "slug": "ame-cloud-ventures",
+   "name": "AME Cloud Ventures",
+   "type": "Investor"
+  },
+  {
+   "slug": "e12-venture-capital",
+   "name": "E12 Venture Capital",
+   "type": "Investor"
+  },
+  {
+   "slug": "mitsui-co-global-investment-inc",
+   "name": "Mitsui & Co. Global Investment Inc.",
+   "type": "Investor"
+  },
+  {
+   "slug": "nemours-childrens-hospital",
+   "name": "Nemours Children's Hospital",
+   "type": "Investor"
+  },
+  {
+   "slug": "a",
+   "name": "A*",
+   "type": "Investor"
+  },
+  {
+   "slug": "sunflower",
+   "name": "Sunflower",
+   "type": "Investor"
+  },
+  {
+   "slug": "valkyrie-ventures",
+   "name": "Valkyrie Ventures",
+   "type": "Investor"
+  },
+  {
+   "slug": "karman-ventures",
+   "name": "Karman Ventures",
+   "type": "Investor"
+  },
+  {
+   "slug": "bobcat",
+   "name": "Bobcat",
+   "type": "Investor"
+  },
+  {
+   "slug": "aether-vc",
+   "name": "Aether VC",
+   "type": "Investor"
+  },
+  {
+   "slug": "1616-ventures",
+   "name": "1616 Ventures",
+   "type": "Investor"
+  },
+  {
+   "slug": "33-east",
+   "name": "33 East",
+   "type": "Investor"
+  },
+  {
+   "slug": "glasswing-ventures",
+   "name": "Glasswing Ventures",
+   "type": "Investor"
+  },
+  {
+   "slug": "runa-capital",
+   "name": "Runa Capital",
+   "type": "Investor"
+  },
+  {
+   "slug": "n47",
+   "name": "N47",
+   "type": "Investor"
+  },
+  {
+   "slug": "signalfire",
+   "name": "SignalFire",
+   "type": "Investor"
+  },
+  {
+   "slug": "customers-bank",
+   "name": "Customers Bank",
+   "type": "Investor"
+  },
+  {
+   "slug": "nea",
+   "name": "NEA",
+   "type": "Investor"
+  },
+  {
+   "slug": "mozilla-ventures",
+   "name": "Mozilla Ventures",
+   "type": "Investor"
+  },
+  {
+   "slug": "ion-stoica",
+   "name": "Ion Stoica",
+   "type": "Investor"
+  },
+  {
+   "slug": "nikesh-arora",
+   "name": "Nikesh Arora",
+   "type": "Investor"
+  },
+  {
+   "slug": "work-bench",
+   "name": "Work-Bench",
+   "type": "Investor"
+  },
+  {
+   "slug": "south-park-commons",
+   "name": "South Park Commons",
+   "type": "Investor"
+  },
+  {
+   "slug": "hyphen-capital",
+   "name": "Hyphen Capital",
+   "type": "Investor"
+  },
+  {
+   "slug": "standard-capital",
+   "name": "Standard Capital",
+   "type": "Investor"
+  },
+  {
+   "slug": "y-combinator",
+   "name": "Y Combinator",
+   "type": "Investor"
+  },
+  {
+   "slug": "vercel-inc",
+   "name": "Vercel Inc.",
+   "type": "Investor"
+  },
+  {
+   "slug": "pioneer",
+   "name": "Pioneer",
+   "type": "Investor"
+  },
+  {
+   "slug": "plural",
+   "name": "Plural",
+   "type": "Investor"
+  },
+  {
+   "slug": "relentless",
+   "name": "Relentless",
+   "type": "Investor"
+  },
+  {
+   "slug": "speedinvest",
+   "name": "Speedinvest",
+   "type": "Investor"
+  },
+  {
+   "slug": "np-hard-ventures",
+   "name": "NP-Hard Ventures",
+   "type": "Investor"
+  },
+  {
+   "slug": "tq-ventures",
+   "name": "TQ Ventures",
+   "type": "Investor"
+  },
+  {
+   "slug": "point-nine",
+   "name": "Point Nine",
+   "type": "Investor"
+  },
+  {
+   "slug": "mayfair-equity-partners",
+   "name": "Mayfair Equity Partners",
+   "type": "Investor"
   }
  ],
  "rounds": [
   {
-   "id": "r1",
-   "company": "example-vision-labs",
-   "round": "Series B",
-   "amount_usd": 85000000,
+   "id": "halter-series-f-2026-12",
+   "company": "halter",
+   "round": "Series F",
+   "amount_usd": 255000000,
+   "date": "2026-12-15",
+   "lead": [
+    "blackbird"
+   ],
+   "investors": [
+    "blackbird",
+    "iconiq",
+    "dst-global",
+    "skip-capital",
+    "bond",
+    "founders-fund",
+    "icehouse-ventures"
+   ],
+   "summary": "Halter raised a $255 million Series F at a $5.3 billion valuation. The funding supports its smart cattle collars, which let ranchers virtually fence and track herds and use an AI assistant for daily recommendations.",
+   "sources": [
+    {
+     "title": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal",
+     "url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+     "publisher": "Crunchbase News"
+    }
+   ]
+  },
+  {
+   "id": "savitar-enterprises-other-2026-12",
+   "company": "savitar-enterprises",
+   "round": "Other",
+   "amount_usd": 45000000,
    "date": "2026-12-18",
    "lead": [
-    "example-ventures"
+    "rmb-capitalworks"
    ],
    "investors": [
-    "example-ventures",
-    "sample-capital"
+    "rmb-capitalworks"
    ],
-   "summary": "Sample entry: the startup raised a Series B to expand its robotics vision platform to European warehouses.",
+   "summary": "Savitar Enterprises raised $45 million to expand its AI operating system for energy and utilities internationally, with a focus on the U.S., the Middle East and India.",
    "sources": [
     {
-     "title": "Sample source",
-     "url": "https://example.com",
-     "publisher": "Example News"
+     "title": "Savitar Enterprises raises $45M for its AI operating system for energy and utilities",
+     "url": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/",
+     "publisher": "SiliconANGLE AI"
     }
    ]
   },
   {
-   "id": "r2",
-   "company": "sample-legal-ai",
-   "round": "Seed",
-   "amount_usd": 6500000,
+   "id": "ellipsis-health-inc-series-b-2026-12",
+   "company": "ellipsis-health-inc",
+   "round": "Series B",
+   "amount_usd": 70000000,
    "date": "2026-12-17",
    "lead": [
-    "placeholder-angels"
+    "cvs-health-ventures",
+    "salesforce"
    ],
    "investors": [
-    "placeholder-angels"
+    "cvs-health-ventures",
+    "salesforce",
+    "khosla-ventures",
+    "green-sands-equity",
+    "ame-cloud-ventures",
+    "e12-venture-capital",
+    "mitsui-co-global-investment-inc",
+    "nemours-childrens-hospital"
    ],
-   "summary": "Sample entry: seed round to hire engineers and launch a contract-review product for mid-sized law firms.",
+   "summary": "Ellipsis Health raised $70 million in a Series B round to expand its Sage AI care manager into more patient care areas, add clinician-support agents, and strengthen EHR workflows and governance.",
    "sources": [
     {
-     "title": "Sample source",
-     "url": "https://example.com",
-     "publisher": "Example News"
+     "title": "Healthcare AI startup Ellipsis Health raises $70M for its Sage care manager",
+     "url": "https://siliconangle.com/2026/12/17/healthcare-ai-startup-ellipsis-health-raises-70m-for-its-sage-care-manager/",
+     "publisher": "SiliconANGLE AI"
     }
    ]
   },
   {
-   "id": "r3",
-   "company": "demo-bio-models",
-   "round": "Series A",
-   "amount_usd": 32000000,
+   "id": "minoic-intelligence-inc-seed-2026-12",
+   "company": "minoic-intelligence-inc",
+   "round": "Seed",
+   "amount_usd": 5900000,
+   "date": "2026-12-17",
+   "lead": [],
+   "investors": [
+    "a",
+    "sunflower",
+    "valkyrie-ventures",
+    "karman-ventures",
+    "bobcat",
+    "aether-vc",
+    "1616-ventures",
+    "33-east"
+   ],
+   "summary": "Minoic Intelligence launched with $5.9 million in pre-seed/seed funding. The money will expand its engineering team and build systems for industrial partners, starting with limestone quarries.",
+   "sources": [
+    {
+     "title": "Minoic Intelligence launches with $5.9M to bring autonomous operations to industrial plants",
+     "url": "https://siliconangle.com/2026/12/17/minoic-intelligence-launches-with-5-9m-to-bring-autonomous-operations-to-industrial-plants/",
+     "publisher": "SiliconANGLE AI"
+    }
+   ]
+  },
+  {
+   "id": "solid-seed-2026-12",
+   "company": "solid",
+   "round": "Seed",
+   "amount_usd": 6000000,
+   "date": "2026-12-17",
+   "lead": [
+    "glasswing-ventures",
+    "runa-capital"
+   ],
+   "investors": [
+    "glasswing-ventures",
+    "runa-capital"
+   ],
+   "summary": "Solid raised $6 million in seed funding to expand its autonomous AI agents' capabilities, scale its infrastructure, and grow its engineering and forward-deployed teams.",
+   "sources": [
+    {
+     "title": "Business automation startup Solid raises $6M for autonomous AI agents",
+     "url": "https://siliconangle.com/2026/12/17/business-automation-startup-solid-raises-6m-for-autonomous-ai-agents/",
+     "publisher": "SiliconANGLE AI"
+    }
+   ]
+  },
+  {
+   "id": "superdial-inc-series-b-2026-12",
+   "company": "superdial-inc",
+   "round": "Series B",
+   "amount_usd": 38500000,
    "date": "2026-12-16",
    "lead": [
-    "sample-capital"
+    "n47"
    ],
    "investors": [
-    "sample-capital",
-    "demo-growth-partners"
+    "n47",
+    "signalfire",
+    "customers-bank"
    ],
-   "summary": "Sample entry: Series A to train larger protein-design models and open a wet lab.",
+   "summary": "SuperDial raised $38.5M in Series B funding led by N47, with SignalFire participating, plus a new debt facility from Customers Bank. The money will add payer workflows, improve agent intelligence, and scale agent-to-agent exchanges.",
    "sources": [
     {
-     "title": "Sample source",
-     "url": "https://example.com",
-     "publisher": "Example News"
+     "title": "SuperDial bags $38.5M to automate communications between healthcare providers and insurers",
+     "url": "https://siliconangle.com/2026/12/16/superdial-bags-38-5m-in-funding-to-automate-communications-between-healthcare-providers-and-insurers/",
+     "publisher": "SiliconANGLE AI"
     }
    ]
   },
   {
-   "id": "r4",
-   "company": "placeholder-agents",
-   "round": "Series C",
-   "amount_usd": 210000000,
-   "date": "2026-12-12",
-   "lead": [
-    "demo-growth-partners"
-   ],
-   "investors": [
-    "demo-growth-partners",
-    "example-ventures"
-   ],
-   "summary": "Sample entry: growth round to scale finance agents across banks in Europe and the US.",
-   "sources": [
-    {
-     "title": "Sample source",
-     "url": "https://example.com",
-     "publisher": "Example News"
-    }
-   ]
-  },
-  {
-   "id": "r5",
-   "company": "example-vision-labs",
+   "id": "all-purpose-inc-series-a-2026-12",
+   "company": "all-purpose-inc",
    "round": "Series A",
-   "amount_usd": 24000000,
-   "date": "2025-06-03",
+   "amount_usd": 180000000,
+   "date": "2026-12-15",
    "lead": [
-    "sample-capital"
+    "nea"
    ],
    "investors": [
-    "sample-capital"
+    "nea",
+    "mozilla-ventures",
+    "ion-stoica",
+    "nikesh-arora"
    ],
-   "summary": "Sample entry: earlier Series A round.",
+   "summary": "All Purpose raised $180M across three rounds, the latest a Series A led by NEA, at a valuation above $1B. The money will fund research, deployment teams, computing infrastructure, and design partner work.",
    "sources": [
     {
-     "title": "Sample source",
-     "url": "https://example.com",
-     "publisher": "Example News"
+     "title": "AI agent swarm startup All Purpose raises $180M from prominent investors",
+     "url": "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/",
+     "publisher": "SiliconANGLE AI"
+    }
+   ]
+  },
+  {
+   "id": "aesona-seed-2026-12",
+   "company": "aesona",
+   "round": "Seed",
+   "amount_usd": 6200000,
+   "date": "2026-12-15",
+   "lead": [
+    "work-bench"
+   ],
+   "investors": [
+    "work-bench",
+    "south-park-commons",
+    "hyphen-capital"
+   ],
+   "summary": "Aesona raised a $6.2M seed round to develop individually aligned AI models that reflect each user's personality and judgment, built on open-source models tuned through weight adjustments.",
+   "sources": [
+    {
+     "title": "AI startup Aesona raises $6.2M to try to prevent a world where disagreement doesn’t exist",
+     "url": "https://siliconangle.com/2026/12/15/ai-startup-aesona-raises-6-2m-to-try-and-prevent-a-world-where-disagreement-doesnt-exist/",
+     "publisher": "SiliconANGLE AI"
+    }
+   ]
+  },
+  {
+   "id": "freebuff-inc-series-a-2026-12",
+   "company": "freebuff-inc",
+   "round": "Series A",
+   "amount_usd": 13300000,
+   "date": "2026-12-15",
+   "lead": [
+    "standard-capital"
+   ],
+   "investors": [
+    "standard-capital",
+    "y-combinator",
+    "vercel-inc",
+    "pioneer"
+   ],
+   "summary": "Freebuff Inc. raised $13.3 million in Series A funding to grow its free, ad-supported AI coding tool and chatbot, expand beyond developers, and build out its 10-person team.",
+   "sources": [
+    {
+     "title": "After almost folding, Freebuff gets a second lease on life with $13.3M in funding",
+     "url": "https://siliconangle.com/2026/12/15/after-almost-folding-freebuff-gets-a-second-lease-on-life-with-13-3m-in-funding/",
+     "publisher": "SiliconANGLE AI"
+    }
+   ]
+  },
+  {
+   "id": "desert-ant-labs-seed-2026-12",
+   "company": "desert-ant-labs",
+   "round": "Seed",
+   "amount_usd": 24600000,
+   "date": "2026-12-21",
+   "lead": [
+    "plural",
+    "relentless"
+   ],
+   "investors": [
+    "plural",
+    "relentless",
+    "speedinvest",
+    "np-hard-ventures",
+    "tq-ventures",
+    "point-nine"
+   ],
+   "summary": "Desert Ant Labs, a Dutch AI company, raised €21 million in seed funding to support new model research, additional chip support, and a larger team.",
+   "sources": [
+    {
+     "title": "Dutch AI startup Desert Ant Labs raises €21 million to turn your cellphone into a data centre",
+     "url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+     "publisher": "EU-Startups"
+    }
+   ]
+  },
+  {
+   "id": "simpleclub-growth-2026-12",
+   "company": "simpleclub",
+   "round": "Growth",
+   "amount_usd": 11700000,
+   "date": "2026-12-18",
+   "lead": [
+    "mayfair-equity-partners"
+   ],
+   "investors": [
+    "mayfair-equity-partners"
+   ],
+   "summary": "simpleclub received €10 million in growth capital from Mayfair Equity Partners, which becomes its majority shareholder. The funds will support AI product development and international expansion, particularly in the USA.",
+   "sources": [
+    {
+     "title": "With over 1,000 corporate customers, simpleclub secures €10 million to accelerate US expansion",
+     "url": "https://www.eu-startups.com/2026/12/with-over-1000-corporate-customers-simpleclub-secures-e10-million-to-accelerate-us-expansion/",
+     "publisher": "EU-Startups"
     }
    ]
   }
@@ -177,12 +608,19 @@
    "slug": "2026-w51",
    "start": "2026-12-14",
    "end": "2026-12-20",
-   "title": "Sample week: robotics vision and finance agents lead",
-   "intro": "This is a preview of the weekly digest. Once the pipeline runs, Claude writes a short original summary of the week's rounds here.",
+   "title": "Halter's $255M Series F leads a $631.6M week across ten AI rounds",
+   "intro": "Ten AI funding rounds with disclosed amounts totaled $631.6M for the week of December 14 to 20, 2026. Halter (Other AI) raised the largest round, a $255M Series F led by Blackbird, about 40% of the weekly total. All Purpose Inc. (AI Agents) was second with a $180M Series A led by NEA. Together the two rounds account for roughly 69% of the total. Savitar Enterprises (Enterprise AI) raised $45M in a round labeled Other, led by RMB Capitalworks.\n\nHealthcare AI had two Series B rounds worth $108.5M combined. Ellipsis Health Inc. raised $70M, co-led by CVS Health Ventures and Salesforce, and SuperDial Inc. raised $38.5M, led by N47. AI Agents totaled $186M across two rounds: All Purpose's Series A and a $6M seed for Solid, co-led by Glasswing Ventures and Runa Capital.\n\nSmaller rounds were spread across several categories. Freebuff Inc. (Developer Tools) raised a $13.3M Series A led by Standard Capital, and simpleclub (Education AI) raised an $11.7M Growth round led by Mayfair Equity Partners. Three seed rounds totaled $18.1M: Aesona (Other AI, $6.2M, led by Work-Bench), Solid ($6M) and Minoic Intelligence Inc. (Robotics, $5.9M, no lead investor listed).",
    "rounds": [
-    "r1",
-    "r2",
-    "r3"
+    "halter-series-f-2026-12",
+    "savitar-enterprises-other-2026-12",
+    "ellipsis-health-inc-series-b-2026-12",
+    "minoic-intelligence-inc-seed-2026-12",
+    "solid-seed-2026-12",
+    "superdial-inc-series-b-2026-12",
+    "all-purpose-inc-series-a-2026-12",
+    "aesona-seed-2026-12",
+    "freebuff-inc-series-a-2026-12",
+    "simpleclub-growth-2026-12"
    ]
   }
  ]
