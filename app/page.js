@@ -1,7 +1,7 @@
 import RoundItem from '../components/RoundItem';
 import { rounds, weeks, companies, investors, SITE } from '../lib/data';
 import { money, date } from '../lib/format';
-import { headline } from '../lib/headline';
+import { headline, kicker } from '../lib/headline';
 
 export default function Home() {
   const since = new Date(new Date(SITE.updated) - 30 * 864e5).toISOString().slice(0, 10);
@@ -18,7 +18,7 @@ export default function Home() {
       <div className="w">
         {top && <section className="front">
           <div className="lead-story">
-            <div className="kicker">Largest round this week · {top.companyObj?.category}</div>
+            <div className="kicker">{kicker('Largest round this week', top.companyObj?.category)}</div>
             <h1><a href={`/companies/${top.company}/`}>{headline(top)}</a></h1>
             <p className="deck">{top.summary}</p>
             <div className="meta">

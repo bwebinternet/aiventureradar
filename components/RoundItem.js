@@ -1,10 +1,10 @@
 import { date } from '../lib/format';
-import { headline } from '../lib/headline';
+import { headline, kicker } from '../lib/headline';
 
 export default function RoundItem({ r }) {
   return (
     <article className="item">
-      <div className="kicker">{r.companyObj?.category} · {r.round}</div>
+      <div className="kicker">{kicker(r.companyObj?.category, r.round) || 'Funding round'}</div>
       <h3><a href={`/companies/${r.company}/`}>{headline(r)}</a></h3>
       <p>{r.summary}</p>
       <div className="meta">
