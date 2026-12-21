@@ -1,4 +1,4 @@
-import RoundCard from '../../../components/RoundCard';
+import RoundItem from '../../../components/RoundItem';
 import { investors, investorMap, roundsBy } from '../../../lib/data';
 import { money } from '../../../lib/format';
 
@@ -32,16 +32,16 @@ export default async function Investor({ params }) {
           <dl className="facts">
             <div><dt>AI rounds</dt><dd>{rs.length}</dd></div>
             <div><dt>Rounds led</dt><dd>{led}</dd></div>
-            <div><dt>Capital in these rounds</dt><dd className="mono">{money(rs.reduce((s, r) => s + (r.amount_usd || 0), 0))}</dd></div>
+            <div><dt>Capital in these rounds</dt><dd>{money(rs.reduce((s, r) => s + (r.amount_usd || 0), 0))}</dd></div>
           </dl>
         </section>
       </div>
       <section className="sec"><div className="w">
         <div className="sec-h"><h2>Portfolio rounds</h2></div>
-        <div className="rounds">{rs.map(r => <RoundCard key={r.id} r={r} />)}</div>
+        <div className="cols">{rs.map(r => <RoundItem key={r.id} r={r} />)}</div>
         {co.length > 0 && <>
           <div className="sec-h" style={{ marginTop: 48 }}><h2>Frequent co-investors</h2></div>
-          <div className="chips">{co.map(x => <a key={x.slug} className="chip" href={`/investors/${x.slug}/`}>{x.name}</a>)}</div>
+          <ul className="names">{co.map(x => <li key={x.slug}><a href={`/investors/${x.slug}/`}>{x.name}</a><span>{x.type}</span></li>)}</ul>
         </>}
       </div></section>
     </main>

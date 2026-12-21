@@ -29,7 +29,7 @@ export default function FundingTable({ rows, categories }) {
         <thead><tr><th>Date</th><th>Company</th><th>Stage</th><th className="num">Amount</th><th>Lead investors</th><th>Category</th></tr></thead>
         <tbody>{list.map(r => (
           <tr key={r.id}>
-            <td className="mono" style={{ whiteSpace: 'nowrap' }}>{date(r.date)}</td>
+            <td className="date">{date(r.date)}</td>
             <td><a href={`/companies/${r.company}/`}>{r.name}</a></td>
             <td>{r.round}</td>
             <td className="num">{money(r.amount_usd)}</td>

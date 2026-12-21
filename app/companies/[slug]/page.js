@@ -36,7 +36,7 @@ export default async function Company({ params }) {
             <p className="lead">{c.description}</p>
           </div>
           <dl className="facts">
-            <div><dt>Total raised</dt><dd className="mono">{money(total)}</dd></div>
+            <div><dt>Total raised</dt><dd>{money(total)}</dd></div>
             <div><dt>Rounds</dt><dd>{rs.length}</dd></div>
             <div><dt>Latest round</dt><dd>{rs[0] ? `${rs[0].round}, ${date(rs[0].date)}` : '–'}</dd></div>
             <div><dt>Country</dt><dd>{country(c.country)}</dd></div>
@@ -44,21 +44,23 @@ export default async function Company({ params }) {
           </dl>
         </section>
       </div>
-      <section className="sec"><div className="w" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(320px,1fr))', gap: 48 }}>
+      <section className="sec"><div className="w" style={{ display: 'grid', gridTemplateColumns: 'minmax(0,2fr) minmax(260px,1fr)', gap: 44 }}>
         <div>
           <div className="sec-h"><h2>Funding history</h2></div>
-          <ol className="tl">{rs.map(r => (
+          <ol className="chron">{rs.map(r => (
             <li key={r.id}>
-              <div className="d">{date(r.date)}</div>
-              <h3>{r.round} · <span className="mono">{money(r.amount_usd)}</span></h3>
+              <div className="date">{date(r.date)}</div>
+              <div>
+              <h3>{r.round}, {money(r.amount_usd)}</h3>
               <p>{r.summary}</p>
               <div className="src">Source: {r.sources.map((s, n) => <span key={n}>{n > 0 && ', '}<a href={s.url} rel="nofollow noopener">{s.publisher}</a></span>)}</div>
+              </div>
             </li>
           ))}</ol>
         </div>
         <div>
           <div className="sec-h"><h2>Investors</h2></div>
-          <div className="chips">{inv.map(i => <a key={i.slug} className="chip" href={`/investors/${i.slug}/`}>{i.name}</a>)}</div>
+          <ul className="names" style={{ columns: 1 }}>{inv.map(i => <li key={i.slug}><a href={`/investors/${i.slug}/`}>{i.name}</a><span>{i.type}</span></li>)}</ul>
         </div>
       </div></section>
     </main>

@@ -10,7 +10,6 @@
   },
   "dependencies": {
     "@fontsource-variable/inter-tight": "^5.2.5",
-    "@fontsource-variable/jetbrains-mono": "^5.2.5",
     "@fontsource-variable/newsreader": "^5.2.5",
     "next": "^15",
     "react": "^19",

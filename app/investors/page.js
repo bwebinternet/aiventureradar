@@ -7,7 +7,7 @@ export default function Investors() {
   return (
     <main className="sec"><div className="w">
       <div className="kicker">Directory</div>
-      <h1 style={{ fontSize: 'clamp(36px,5vw,56px)', margin: '12px 0 28px' }}>Most active AI investors</h1>
+      <h1 className="page-title">Most active AI investors</h1>
       <div className="tbl-wrap"><table className="tbl">
         <thead><tr><th>Investor</th><th>Type</th><th className="num">AI rounds tracked</th></tr></thead>
         <tbody>{list.map(i => <tr key={i.slug}><td><a href={`/investors/${i.slug}/`}>{i.name}</a></td><td className="soft">{i.type}</td><td className="num">{i.n}</td></tr>)}</tbody>

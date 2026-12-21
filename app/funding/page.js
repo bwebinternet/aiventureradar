@@ -11,8 +11,8 @@ export default function Funding() {
   }));
   return (
     <main className="sec"><div className="w">
-      <div className="kicker">Database</div>
-      <h1 style={{ fontSize: 'clamp(36px,5vw,56px)', margin: '12px 0 28px' }}>AI funding rounds</h1>
+      <div className="kicker">The table</div>
+      <h1 className="page-title">AI funding rounds</h1>
       <FundingTable rows={rows} categories={categories} />
     </div></main>
   );
