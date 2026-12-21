@@ -27,7 +27,7 @@ Not funding: acquisitions, IPOs, funds being raised by VCs, grants under $1M, op
 Reply with JSON only:
 {{
  "is_ai_funding": true/false,
- "company": "official company name",
+ "company": "company name as commonly written, without legal suffixes like Inc., Ltd., GmbH",
  "company_website": "https://... or null",
  "company_one_liner": "what the company does, max 20 words, own words",
  "category": one of {categories},
@@ -65,7 +65,18 @@ def ensure_investor(site, name):
     return slug
 
 
+LEGAL = re.compile(r"[,\s]+(inc|incorporated|corp|corporation|ltd|limited|llc|gmbh|ag|sas|sa|bv|b\.v|oy|ab|plc|co)\.?$", re.I)
+
+
+def clean_name(n):
+    n = n.strip()
+    while LEGAL.search(n):
+        n = LEGAL.sub("", n).strip()
+    return n
+
+
 def merge(site, rec, item):
+    rec["company"] = clean_name(rec["company"])
     cslug = slugify(rec["company"])
     comp = next((c for c in site["companies"] if c["slug"] == cslug), None)
     if not comp:

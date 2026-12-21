@@ -12,7 +12,7 @@ PROMPT = """You write the weekly digest of an AI funding tracker. Here are the A
 
 Write JSON only:
 {{"title": "headline, max 12 words, names the biggest theme or deal",
-  "intro": "2-3 short paragraphs separated by a blank line: biggest rounds, notable investors, patterns across categories. Factual, no hype, no investment advice, only facts from the data above."}}"""
+  "intro": "2-3 short paragraphs separated by a blank line: biggest rounds, notable investors, patterns across categories. Factual, no hype, no investment advice, only facts from the data above. Do not mention category or stage labels such as \"Other AI\" or \"Other\" literally, describe what the company does instead; do not put categories in brackets."}}"""
 
 
 def main():

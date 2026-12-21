@@ -24,16 +24,16 @@
    "description": "AI-native operating system for energy and utility operators, covering inspection, maintenance and protection of critical infrastructure."
   },
   {
-   "slug": "ellipsis-health-inc",
-   "name": "Ellipsis Health Inc.",
+   "slug": "ellipsis-health",
+   "name": "Ellipsis Health",
    "category": "Healthcare AI",
    "country": "US",
    "website": null,
    "description": "Builds Sage, an AI care manager that contacts patients by phone and text to close care gaps and support care transitions."
   },
   {
-   "slug": "minoic-intelligence-inc",
-   "name": "Minoic Intelligence Inc.",
+   "slug": "minoic-intelligence",
+   "name": "Minoic Intelligence",
    "category": "Robotics",
    "country": null,
    "website": null,
@@ -48,16 +48,16 @@
    "description": "Builds autonomous AI agents with dedicated operating environments to run company operations end to end."
   },
   {
-   "slug": "superdial-inc",
-   "name": "SuperDial Inc.",
+   "slug": "superdial",
+   "name": "SuperDial",
    "category": "Healthcare AI",
    "country": null,
    "website": null,
    "description": "Develops AI voice agents that automate healthcare payer operations, insurance verification, and administrative outreach."
   },
   {
-   "slug": "all-purpose-inc",
-   "name": "All Purpose Inc.",
+   "slug": "all-purpose",
+   "name": "All Purpose",
    "category": "AI Agents",
    "country": null,
    "website": null,
@@ -72,8 +72,8 @@
    "description": "Builds personalized AI models that mirror individual users' thinking, tuned on hardware users own."
   },
   {
-   "slug": "freebuff-inc",
-   "name": "Freebuff Inc.",
+   "slug": "freebuff",
+   "name": "Freebuff",
    "category": "Developer Tools",
    "country": "US",
    "website": null,
@@ -383,8 +383,8 @@
    ]
   },
   {
-   "id": "ellipsis-health-inc-series-b-2026-12",
-   "company": "ellipsis-health-inc",
+   "id": "ellipsis-health-series-b-2026-12",
+   "company": "ellipsis-health",
    "round": "Series B",
    "amount_usd": 70000000,
    "date": "2026-12-17",
@@ -412,8 +412,8 @@
    ]
   },
   {
-   "id": "minoic-intelligence-inc-seed-2026-12",
-   "company": "minoic-intelligence-inc",
+   "id": "minoic-intelligence-seed-2026-12",
+   "company": "minoic-intelligence",
    "round": "Seed",
    "amount_usd": 5900000,
    "date": "2026-12-17",
@@ -461,8 +461,8 @@
    ]
   },
   {
-   "id": "superdial-inc-series-b-2026-12",
-   "company": "superdial-inc",
+   "id": "superdial-series-b-2026-12",
+   "company": "superdial",
    "round": "Series B",
    "amount_usd": 38500000,
    "date": "2026-12-16",
@@ -484,8 +484,8 @@
    ]
   },
   {
-   "id": "all-purpose-inc-series-a-2026-12",
-   "company": "all-purpose-inc",
+   "id": "all-purpose-series-a-2026-12",
+   "company": "all-purpose",
    "round": "Series A",
    "amount_usd": 180000000,
    "date": "2026-12-15",
@@ -531,8 +531,8 @@
    ]
   },
   {
-   "id": "freebuff-inc-series-a-2026-12",
-   "company": "freebuff-inc",
+   "id": "freebuff-series-a-2026-12",
+   "company": "freebuff",
    "round": "Series A",
    "amount_usd": 13300000,
    "date": "2026-12-15",
@@ -609,17 +609,17 @@
    "start": "2026-12-14",
    "end": "2026-12-20",
    "title": "Halter's $255M Series F leads a $631.6M week across ten AI rounds",
-   "intro": "Ten AI funding rounds with disclosed amounts totaled $631.6M for the week of December 14 to 20, 2026. Halter (Other AI) raised the largest round, a $255M Series F led by Blackbird, about 40% of the weekly total. All Purpose Inc. (AI Agents) was second with a $180M Series A led by NEA. Together the two rounds account for roughly 69% of the total. Savitar Enterprises (Enterprise AI) raised $45M in a round labeled Other, led by RMB Capitalworks.\n\nHealthcare AI had two Series B rounds worth $108.5M combined. Ellipsis Health Inc. raised $70M, co-led by CVS Health Ventures and Salesforce, and SuperDial Inc. raised $38.5M, led by N47. AI Agents totaled $186M across two rounds: All Purpose's Series A and a $6M seed for Solid, co-led by Glasswing Ventures and Runa Capital.\n\nSmaller rounds were spread across several categories. Freebuff Inc. (Developer Tools) raised a $13.3M Series A led by Standard Capital, and simpleclub (Education AI) raised an $11.7M Growth round led by Mayfair Equity Partners. Three seed rounds totaled $18.1M: Aesona (Other AI, $6.2M, led by Work-Bench), Solid ($6M) and Minoic Intelligence Inc. (Robotics, $5.9M, no lead investor listed).",
+   "intro": "Ten AI funding rounds with disclosed amounts totaled $631.6M for the week of December 14 to 20, 2026. Halter raised the largest round, a $255M Series F led by Blackbird, about 40% of the weekly total. All Purpose was second with a $180M Series A led by NEA. Together the two rounds account for roughly 69% of the total. Savitar Enterprises raised $45M, led by RMB Capitalworks.\n\nHealthcare AI had two Series B rounds worth $108.5M combined. Ellipsis Health raised $70M, co-led by CVS Health Ventures and Salesforce, and SuperDial raised $38.5M, led by N47. AI Agents totaled $186M across two rounds: All Purpose's Series A and a $6M seed for Solid, co-led by Glasswing Ventures and Runa Capital.\n\nSmaller rounds were spread across several categories. Freebuff raised a $13.3M Series A led by Standard Capital, and simpleclub raised an $11.7M Growth round led by Mayfair Equity Partners. Three seed rounds totaled $18.1M: Aesona ($6.2M, led by Work-Bench), Solid ($6M) and Minoic Intelligence ($5.9M, no lead investor listed).",
    "rounds": [
     "halter-series-f-2026-12",
     "savitar-enterprises-other-2026-12",
-    "ellipsis-health-inc-series-b-2026-12",
-    "minoic-intelligence-inc-seed-2026-12",
+    "ellipsis-health-series-b-2026-12",
+    "minoic-intelligence-seed-2026-12",
     "solid-seed-2026-12",
-    "superdial-inc-series-b-2026-12",
-    "all-purpose-inc-series-a-2026-12",
+    "superdial-series-b-2026-12",
+    "all-purpose-series-a-2026-12",
     "aesona-seed-2026-12",
-    "freebuff-inc-series-a-2026-12",
+    "freebuff-series-a-2026-12",
     "simpleclub-growth-2026-12"
    ]
   }
