@@ -4,7 +4,7 @@
   "url": "https://aiventureradar.com",
   "tagline": "Who is funding AI — every round, every investor, tracked daily.",
   "sample": false,
-  "updated": "2026-12-21"
+  "updated": "2026-12-22"
  },
  "companies": [
   {
@@ -94,6 +94,38 @@
    "country": "DE",
    "website": null,
    "description": "AI-powered platform for training, retraining, and continuing education of skilled workers in companies."
+  },
+  {
+   "slug": "earendil",
+   "name": "Earendil",
+   "category": "AI Agents",
+   "country": "AT",
+   "website": null,
+   "description": "Builds Pi, an open source AI agent harness and Pi Roam platform for multi-user agents."
+  },
+  {
+   "slug": "xios3",
+   "name": "XIOS/3",
+   "category": "Developer Tools",
+   "country": "SE",
+   "website": null,
+   "description": "Swedish startup building an AI-optimized, low-token output format and runtime for developers creating scalable AI-generated apps."
+  },
+  {
+   "slug": "dalpha",
+   "name": "Dalpha",
+   "category": "Enterprise AI",
+   "country": "KR",
+   "website": null,
+   "description": "Develops social world models that predict and simulate human responses to business decisions."
+  },
+  {
+   "slug": "quantum-systems",
+   "name": "Quantum Systems",
+   "category": "Security AI",
+   "country": "DE",
+   "website": "https://quantum-systems.com",
+   "description": "Munich-based defence company building AI-enabled hardware, software and systems for unmanned air, land and sea platforms."
   }
  ],
  "investors": [
@@ -330,6 +362,136 @@
   {
    "slug": "mayfair-equity-partners",
    "name": "Mayfair Equity Partners",
+   "type": "Investor"
+  },
+  {
+   "slug": "usv",
+   "name": "USV",
+   "type": "Investor"
+  },
+  {
+   "slug": "accel",
+   "name": "Accel",
+   "type": "Investor"
+  },
+  {
+   "slug": "balderton",
+   "name": "Balderton",
+   "type": "Investor"
+  },
+  {
+   "slug": "peter-steinberger",
+   "name": "Peter Steinberger",
+   "type": "Investor"
+  },
+  {
+   "slug": "xcerion",
+   "name": "Xcerion",
+   "type": "Investor"
+  },
+  {
+   "slug": "m2-asset-management",
+   "name": "M2 Asset Management",
+   "type": "Investor"
+  },
+  {
+   "slug": "vinnova",
+   "name": "Vinnova",
+   "type": "Investor"
+  },
+  {
+   "slug": "tobi-lutke",
+   "name": "Tobi Lütke",
+   "type": "Investor"
+  },
+  {
+   "slug": "ivan-zhang",
+   "name": "Ivan Zhang",
+   "type": "Investor"
+  },
+  {
+   "slug": "krafton",
+   "name": "Krafton",
+   "type": "Investor"
+  },
+  {
+   "slug": "k2-investment-partners",
+   "name": "K2 Investment Partners",
+   "type": "Investor"
+  },
+  {
+   "slug": "legend-capital",
+   "name": "Legend Capital",
+   "type": "Investor"
+  },
+  {
+   "slug": "nau-ib-capital",
+   "name": "NAU IB Capital",
+   "type": "Investor"
+  },
+  {
+   "slug": "pinot-partners",
+   "name": "Pinot Partners",
+   "type": "Investor"
+  },
+  {
+   "slug": "mirae-asset-venture-investment",
+   "name": "Mirae Asset Venture Investment",
+   "type": "Investor"
+  },
+  {
+   "slug": "dsc-investment",
+   "name": "DSC Investment",
+   "type": "Investor"
+  },
+  {
+   "slug": "sazze-partners",
+   "name": "Sazze Partners",
+   "type": "Investor"
+  },
+  {
+   "slug": "union-square-ventures",
+   "name": "Union Square Ventures",
+   "type": "Investor"
+  },
+  {
+   "slug": "cal-henderson",
+   "name": "Cal Henderson",
+   "type": "Investor"
+  },
+  {
+   "slug": "david-cramer",
+   "name": "David Cramer",
+   "type": "Investor"
+  },
+  {
+   "slug": "fernando-terres",
+   "name": "Fernando Terrés",
+   "type": "Investor"
+  },
+  {
+   "slug": "gustav-soderstrom",
+   "name": "Gustav Söderström",
+   "type": "Investor"
+  },
+  {
+   "slug": "jan-oberhauser",
+   "name": "Jan Oberhauser",
+   "type": "Investor"
+  },
+  {
+   "slug": "karri-saarinen",
+   "name": "Karri Saarinen",
+   "type": "Investor"
+  },
+  {
+   "slug": "vlad-yatsenko",
+   "name": "Vlad Yatsenko",
+   "type": "Investor"
+  },
+  {
+   "slug": "hedosophia",
+   "name": "Hedosophia",
    "type": "Investor"
   }
  ],
@@ -578,6 +740,11 @@
      "title": "Dutch AI startup Desert Ant Labs raises €21 million to turn your cellphone into a data centre",
      "url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
      "publisher": "EU-Startups"
+    },
+    {
+     "title": "Desert Ant Labs raises $22.5M to run small AI models on phones and laptops",
+     "url": "https://siliconangle.com/2026/12/21/desert-ant-labs-raises-22-5m-to-run-small-ai-models-on-phones-and-laptops/",
+     "publisher": "SiliconANGLE AI"
     }
    ]
   },
@@ -598,6 +765,123 @@
     {
      "title": "With over 1,000 corporate customers, simpleclub secures €10 million to accelerate US expansion",
      "url": "https://www.eu-startups.com/2026/12/with-over-1000-corporate-customers-simpleclub-secures-e10-million-to-accelerate-us-expansion/",
+     "publisher": "EU-Startups"
+    }
+   ]
+  },
+  {
+   "id": "earendil-seed-2026-12",
+   "company": "earendil",
+   "round": "Seed",
+   "amount_usd": 25000000,
+   "date": "2026-12-21",
+   "lead": [
+    "usv",
+    "accel",
+    "balderton",
+    "union-square-ventures"
+   ],
+   "investors": [
+    "usv",
+    "accel",
+    "balderton",
+    "peter-steinberger",
+    "tobi-lutke",
+    "ivan-zhang",
+    "union-square-ventures",
+    "cal-henderson",
+    "david-cramer",
+    "fernando-terres",
+    "gustav-soderstrom",
+    "jan-oberhauser",
+    "karri-saarinen",
+    "vlad-yatsenko"
+   ],
+   "summary": "Earendil, a Vienna-based open source AI software company, raised a $25 million seed round led by USV, Accel and Balderton. The funding will expand its team and build a business around its open source tools.",
+   "sources": [
+    {
+     "title": "Earendil releases Pi Roam, an open source agentic operating system",
+     "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+     "publisher": "TechCrunch AI"
+    },
+    {
+     "title": "Agent harness developer Earendil raises $25M in seed funding",
+     "url": "https://siliconangle.com/2026/12/21/agent-harness-developer-earendil-raises-25m-in-seed-funding/",
+     "publisher": "SiliconANGLE AI"
+    },
+    {
+     "title": "Lord of the Rings-inspired Earendil raises €23 million for open-source AI agents",
+     "url": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/",
+     "publisher": "EU-Startups"
+    }
+   ]
+  },
+  {
+   "id": "xios3-other-2026-12",
+   "company": "xios3",
+   "round": "Other",
+   "amount_usd": 12800000,
+   "date": "2026-12-22",
+   "lead": [
+    "xcerion"
+   ],
+   "investors": [
+    "xcerion",
+    "m2-asset-management",
+    "vinnova"
+   ],
+   "summary": "XIOS/3 raised €12 million (about $12.8 million) from Xcerion, M2 Asset Management and Sweden's Vinnova. The funding supports its AI output format, runtime and flagship XIOS/3 Studio product.",
+   "sources": [
+    {
+     "title": "Swedish startup XIOS/3 gets €12M in backing to reimagine vibe coding outputs",
+     "url": "https://siliconangle.com/2026/12/22/swedish-startup-xios-3-gets-e12m-in-backing-to-reimagine-vibe-coding-outputs/",
+     "publisher": "SiliconANGLE AI"
+    }
+   ]
+  },
+  {
+   "id": "dalpha-series-a-2026-12",
+   "company": "dalpha",
+   "round": "Series A",
+   "amount_usd": 35000000,
+   "date": "2026-12-21",
+   "lead": [],
+   "investors": [
+    "krafton",
+    "k2-investment-partners",
+    "legend-capital",
+    "nau-ib-capital",
+    "pinot-partners",
+    "mirae-asset-venture-investment",
+    "dsc-investment",
+    "sazze-partners"
+   ],
+   "summary": "Dalpha raised $35 million in Series A funding to build social world models that predict how consumers and audiences respond to business decisions, such as price changes or new products.",
+   "sources": [
+    {
+     "title": "Dalpha raises $35M to build AI that can predict human behavior",
+     "url": "https://siliconangle.com/2026/12/21/dalpha-raises-35m-to-build-ai-that-can-predict-human-behavior/",
+     "publisher": "SiliconANGLE AI"
+    }
+   ]
+  },
+  {
+   "id": "quantum-systems-series-d-2026-12",
+   "company": "quantum-systems",
+   "round": "Series D",
+   "amount_usd": null,
+   "date": "2026-12-22",
+   "lead": [
+    "hedosophia"
+   ],
+   "investors": [
+    "hedosophia"
+   ],
+   "summary": "Quantum Systems announced the first closing of an extension to its Series D at a €10.2 billion valuation, with the amount undisclosed. Hedosophia is reportedly leading, and the money will fund production scaling and product development.",
+   "sources": [
+    {
+     "title": "Quantum Systems raises additional Series D capital with €10 billion valuation to become Germany’s fourth ‘decacorn’",
+     "url": "https://www.eu-startups.com/2026/12/quantum-systems-raises-additional-series-d-capital-with-e10-billion-valuation-to-become-germanys-fourth-decacorn/",
      "publisher": "EU-Startups"
     }
    ]
