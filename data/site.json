@@ -4,7 +4,7 @@
   "url": "https://aiventureradar.com",
   "tagline": "Who is funding AI — every round, every investor, tracked daily.",
   "sample": false,
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
  },
  "companies": [
   {
@@ -126,6 +126,22 @@
    "country": "DE",
    "website": "https://quantum-systems.com",
    "description": "Munich-based defence company building AI-enabled hardware, software and systems for unmanned air, land and sea platforms."
+  },
+  {
+   "slug": "einride",
+   "name": "Einride",
+   "category": "Autonomous Vehicles",
+   "country": "SE",
+   "website": null,
+   "description": "Operates electric and cabless autonomous freight trucks, with Saga AI software for fleet and shipment management."
+  },
+  {
+   "slug": "petrichor",
+   "name": "Petrichor",
+   "category": "Enterprise AI",
+   "country": "RS",
+   "website": null,
+   "description": "Unified AI revenue memory platform that connects customer data and automates sales, marketing and customer success next steps."
   }
  ],
  "investors": [
@@ -492,6 +508,16 @@
   {
    "slug": "hedosophia",
    "name": "Hedosophia",
+   "type": "Investor"
+  },
+  {
+   "slug": "launchub-ventures",
+   "name": "LAUNCHub Ventures",
+   "type": "Investor"
+  },
+  {
+   "slug": "day-one-capital",
+   "name": "Day One Capital",
    "type": "Investor"
   }
  ],
@@ -882,6 +908,46 @@
     {
      "title": "Quantum Systems raises additional Series D capital with €10 billion valuation to become Germany’s fourth ‘decacorn’",
      "url": "https://www.eu-startups.com/2026/12/quantum-systems-raises-additional-series-d-capital-with-e10-billion-valuation-to-become-germanys-fourth-decacorn/",
+     "publisher": "EU-Startups"
+    }
+   ]
+  },
+  {
+   "id": "einride-other-2026-12",
+   "company": "einride",
+   "round": "Other",
+   "amount_usd": 20000000,
+   "date": "2026-12-23",
+   "lead": [],
+   "investors": [],
+   "summary": "Einride, a Stockholm-based electric and autonomous freight company, secured over €18.72 million in non-dilutive financing from an unnamed provider, tied to a new customer contract. The company says the funds will support expansion and commercial growth without issuing new shares.",
+   "sources": [
+    {
+     "title": "Sweden’s Einride secures over €18.72 million in non-dilutive financing backed by a new customer contract",
+     "url": "https://www.eu-startups.com/2026/12/swedens-einride-secures-over-e18-72-million-in-non-dilutive-financing-backed-by-a-new-customer-contract/",
+     "publisher": "EU-Startups"
+    }
+   ]
+  },
+  {
+   "id": "petrichor-pre-seed-2026-12",
+   "company": "petrichor",
+   "round": "Pre-Seed",
+   "amount_usd": 2786000,
+   "date": "2026-12-22",
+   "lead": [
+    "launchub-ventures",
+    "day-one-capital"
+   ],
+   "investors": [
+    "launchub-ventures",
+    "day-one-capital"
+   ],
+   "summary": "Belgrade-based Petrichor raised €2.6 million in a pre-Seed round co-led by LAUNCHub Ventures and Day One Capital. The funding will go to marketing for growth, hiring, and core technology development.",
+   "sources": [
+    {
+     "title": "AI startup Petrichor raises €2.6 million in record-breaking Western Balkan pre-Seed round",
+     "url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
      "publisher": "EU-Startups"
     }
    ]
