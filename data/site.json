@@ -4,7 +4,7 @@
   "url": "https://aiventureradar.com",
   "tagline": "Who is funding AI — every round, every investor, tracked daily.",
   "sample": false,
-  "updated": "2026-12-27"
+  "updated": "2026-12-28"
  },
  "companies": [
   {
@@ -971,6 +971,22 @@
     "aesona-seed-2026-12",
     "freebuff-series-a-2026-12",
     "simpleclub-growth-2026-12"
+   ]
+  },
+  {
+   "slug": "2026-w52",
+   "start": "2026-12-21",
+   "end": "2026-12-27",
+   "title": "Dalpha's $35M Series A tops a week of enterprise AI funding",
+   "intro": "Dalpha, an enterprise AI company, raised the largest disclosed round of the week: a $35 million Series A with no lead investor listed. Two seed rounds followed at nearly the same size. AI agents startup Earendil raised $25 million, and AI infrastructure company Desert Ant Labs raised $24.6 million. Autonomous vehicle company Einride raised $20 million, also with no lead listed. In total, the six rounds with disclosed amounts came to about $120.2 million.\n\nOn the investor side, Earendil's round lists USV, Accel, Balderton and Union Square Ventures. Desert Ant Labs' seed was led by Plural and Relentless. Hedosophia led a Series D for Quantum Systems, a security AI company, but the amount was not disclosed. Xcerion led a $12.8 million round for developer tools company XIOS/3. LAUNCHub Ventures and Day One Capital backed Petrichor's $2.79 million pre-seed round.\n\nEnterprise AI was the only area with more than one round this week, at the top and bottom of the size range: Dalpha's $35 million and Petrichor's $2.79 million. Four of the six disclosed rounds were $20 million or more, and two of those were seed rounds. The remaining funding went to agents, infrastructure, autonomous driving, security and developer tooling.",
+   "rounds": [
+    "desert-ant-labs-seed-2026-12",
+    "earendil-seed-2026-12",
+    "xios3-other-2026-12",
+    "dalpha-series-a-2026-12",
+    "quantum-systems-series-d-2026-12",
+    "einride-other-2026-12",
+    "petrichor-pre-seed-2026-12"
    ]
   }
  ]
