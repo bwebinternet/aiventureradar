@@ -4,7 +4,7 @@
   "url": "https://aiventureradar.com",
   "tagline": "Who is funding AI — every round, every investor, tracked daily.",
   "sample": false,
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
  },
  "companies": [
   {
@@ -142,6 +142,14 @@
    "country": "RS",
    "website": null,
    "description": "Unified AI revenue memory platform that connects customer data and automates sales, marketing and customer success next steps."
+  },
+  {
+   "slug": "robbyant",
+   "name": "Robbyant",
+   "category": "Robotics",
+   "country": "CN",
+   "website": null,
+   "description": "Chinese embodied AI company building general-purpose foundation models, or robot brains, for many types of robots."
   }
  ],
  "investors": [
@@ -518,6 +526,11 @@
   {
    "slug": "day-one-capital",
    "name": "Day One Capital",
+   "type": "Investor"
+  },
+  {
+   "slug": "ant-group",
+   "name": "Ant Group",
    "type": "Investor"
   }
  ],
@@ -949,6 +962,25 @@
      "title": "AI startup Petrichor raises €2.6 million in record-breaking Western Balkan pre-Seed round",
      "url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
      "publisher": "EU-Startups"
+    }
+   ]
+  },
+  {
+   "id": "robbyant-series-a-2026-12",
+   "company": "robbyant",
+   "round": "Series A",
+   "amount_usd": 840000,
+   "date": "2026-12-28",
+   "lead": [],
+   "investors": [
+    "ant-group"
+   ],
+   "summary": "Robbyant raised a Series A round from more than 20 strategic and financial investors to develop more embodied AI foundation models and commercialize its robotic intelligence software. The article's stated 6 million yuan converts to roughly $840K, though it also cites $890M, which appears to be an error.",
+   "sources": [
+    {
+     "title": "Robbyant raises $890M to build a general-purpose robot ‘brain’",
+     "url": "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/",
+     "publisher": "SiliconANGLE AI"
     }
    ]
   }
