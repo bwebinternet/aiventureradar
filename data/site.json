@@ -4,7 +4,7 @@
   "url": "https://aiventureradar.com",
   "tagline": "Who is funding AI — every round, every investor, tracked daily.",
   "sample": false,
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  "companies": [
   {
@@ -150,6 +150,14 @@
    "country": "CN",
    "website": null,
    "description": "Chinese embodied AI company building general-purpose foundation models, or robot brains, for many types of robots."
+  },
+  {
+   "slug": "vocals",
+   "name": "Vocals",
+   "category": "AI Agents",
+   "country": "ES",
+   "website": null,
+   "description": "Voice AI copilot that helps maintenance technicians diagnose and log equipment faults by phone."
   }
  ],
  "investors": [
@@ -531,6 +539,21 @@
   {
    "slug": "ant-group",
    "name": "Ant Group",
+   "type": "Investor"
+  },
+  {
+   "slug": "abac-nest-ventures",
+   "name": "Abac Nest Ventures",
+   "type": "Investor"
+  },
+  {
+   "slug": "4founders-capital",
+   "name": "4Founders Capital",
+   "type": "Investor"
+  },
+  {
+   "slug": "athos-capital",
+   "name": "Athos Capital",
    "type": "Investor"
   }
  ],
@@ -981,6 +1004,29 @@
      "title": "Robbyant raises $890M to build a general-purpose robot ‘brain’",
      "url": "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/",
      "publisher": "SiliconANGLE AI"
+    }
+   ]
+  },
+  {
+   "id": "vocals-pre-seed-2026-12",
+   "company": "vocals",
+   "round": "Pre-Seed",
+   "amount_usd": 1380000,
+   "date": "2026-12-31",
+   "lead": [
+    "abac-nest-ventures"
+   ],
+   "investors": [
+    "abac-nest-ventures",
+    "4founders-capital",
+    "athos-capital"
+   ],
+   "summary": "Barcelona-based Vocals raised €1.3 million in a pre-Seed round led by Abac Nest Ventures. The funding will expand its voice AI maintenance copilot into more industries and countries, and support hiring.",
+   "sources": [
+    {
+     "title": "Barcelona-based Vocals raises €1.3 million to bring its voice AI copilot to more maintenance technicians",
+     "url": "https://www.eu-startups.com/2026/12/barcelona-based-vocals-raises-e1-3-million-to-bring-its-voice-ai-copilot-to-more-maintenance-technicians/",
+     "publisher": "EU-Startups"
     }
    ]
   }
